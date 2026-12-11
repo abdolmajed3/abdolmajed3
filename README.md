@@ -1,26 +1,75 @@
-### Hi there 👋
+# Abdolmajed Shahbakhsh
 
-# 💫 About Me:
-🔭 I’m currently working as front end developer<br>🤝 I’m happy to help people<br>🌱 I’m currently learning advanced JavaScript and its library's and frameworks<br>💬 Ask me about WordPress and JavaScript
+**Software Engineer | Frontend & Product Engineering**
 
+I build production-ready software, modernize legacy platforms, and develop applications that solve real-world problems.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/abdolmajed3) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/abdolmajed-shahbakhsh) 
+With 15+ years of experience in software and web development, I combine hands-on engineering with a product-oriented approach — from understanding complex requirements to designing, building, and improving maintainable applications.
 
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=for-the-badge&logo=jquery&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23000000.svg?style=for-the-badge&logo=npm&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobephotoshop-%2331A8FF.svg?style=for-the-badge&logo=adobephotoshop&logoColor=white) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=abdolmajed3&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=abdolmajed3&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=abdolmajed3&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+Currently working as a **Software Engineer at WeProDev**, with a strong focus on frontend engineering and continued growth across the broader software engineering stack.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=abdolmajed3&theme=nord&no-frame=true&no-bg=true&margin-w=4)
+## Engineering Focus
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=abdolmajed3&limit=5&theme=dark&combine_all_yearly_contributions=true)
+- **Frontend Engineering** — React, Next.js, TypeScript, JavaScript
+- **Application Architecture** — Maintainable codebases, component systems, API integration
+- **Product Engineering** — Building and evolving real-world software products
+- **Platform Modernization** — Migrating legacy applications to modern architectures
+- **Performance Engineering** — Web performance, Core Web Vitals, and optimization
+- **AI & Automation** — Practical AI-powered applications and workflow automation
 
----
-[![](https://visitcount.itsvg.in/api?id=abdolmajed3&icon=0&color=0)](https://visitcount.itsvg.in)
+## Technology
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**Frontend:** React · Next.js · TypeScript · JavaScript · Tailwind CSS
+
+**Backend & Data:** Node.js · Python · PostgreSQL · SQLite · Supabase · REST APIs
+
+**Tools & Infrastructure:** Git · Linux · Docker · GitHub Actions · FFmpeg
+
+**Currently expanding:** Go · Backend Engineering · System Design · Software Testing
+
+## Selected Work
+
+### MyCareerOS
+An open-source career management platform that helps developers discover, analyze, and manage job opportunities.
+
+- AI-powered job analysis using Google Gemini
+- Automated job discovery and ingestion
+- Application tracking through a Kanban workflow
+- Dashboard and data management with Supabase
+
+**Stack:** Next.js · React · TypeScript · Python · Supabase · Gemini
+
+[Explore the repository](https://github.com/abdolmajed3/mycareeros)
+
+### Multilingual Publishing Platforms
+Professional experience developing and modernizing content-heavy publishing platforms.
+
+- Modernizing legacy CMS-based platforms
+- Building headless WordPress architectures
+- Developing multilingual Next.js frontends
+- Improving web performance and user experience
+
+**Stack:** Next.js · React · WordPress · TypeScript · REST APIs
+
+### Taftan Soft Tailor Management
+A business management product for tailoring businesses, covering customer records, measurements, orders, financial workflows, and business operations.
+
+**Stack:** Next.js · Electron · React Native · TypeScript · Prisma · SQLite
+
+### Vidgen
+A local video processing and clipping application that combines web technologies with Python and FFmpeg.
+
+**Focus:** Video processing · Backend services · Docker · Automation
+
+*Some of my professional work is private or client-owned. These projects are described as case studies rather than presented as public source-code repositories.*
+
+## Open Source
+
+I value open-source software, maintainable code, and sharing practical engineering knowledge.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/abdolmajed-shahbakhsh/)
+- [GitHub](https://github.com/abdolmajed3)
+
+Interested in building useful software with engineering teams that value product thinking, maintainability, and practical problem-solving.
